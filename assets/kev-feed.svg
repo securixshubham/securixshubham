@@ -1,23 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360">
 <rect width="100%" height="100%" rx="16" fill="#050b08" stroke="#20c878" stroke-width="2"/>
 <text x="28" y="42" font-family="monospace" font-size="20" font-weight="bold" fill="#65ff9b">SECURIX // CISA KNOWN EXPLOITED VULNERABILITIES</text>
-<text x="28" y="70" font-family="monospace" font-size="13" font-weight="normal" fill="#9adbb2">Catalog version: 2026.12.09  |  Total entries: 1821</text>
-<text x="28" y="94" font-family="monospace" font-size="12" font-weight="normal" fill="#78a98a">Catalog released: 2026-12-09T20:16:27.4496Z</text>
+<text x="28" y="70" font-family="monospace" font-size="13" font-weight="normal" fill="#9adbb2">Catalog version: 2026.12.10  |  Total entries: 1825</text>
+<text x="28" y="94" font-family="monospace" font-size="12" font-weight="normal" fill="#78a98a">Catalog released: 2026-12-10T20:48:33.5411Z</text>
 <line x1="28" y1="110" x2="972" y2="110" stroke="#176b43"/>
-<text x="30" y="145" font-family="monospace" font-size="14" font-weight="bold" fill="#c7ffd9">CVE-2026-23871  |  Meta Platforms WhatsApp</text>
-<text x="52" y="165" font-family="monospace" font-size="11" font-weight="normal" fill="#83bd98">Added: 2026-12-09  |  Ransomware use: Unknown</text>
-<text x="30" y="193" font-family="monospace" font-size="14" font-weight="bold" fill="#c7ffd9">CVE-2026-52910  |  Linux Kernel</text>
-<text x="52" y="213" font-family="monospace" font-size="11" font-weight="normal" fill="#83bd98">Added: 2026-12-09  |  Ransomware use: Unknown</text>
-<text x="30" y="241" font-family="monospace" font-size="14" font-weight="bold" fill="#c7ffd9">CVE-2026-142748  |  Microsoft .NET Framework</text>
-<text x="52" y="261" font-family="monospace" font-size="11" font-weight="normal" fill="#83bd98">Added: 2026-12-09  |  Ransomware use: Unknown</text>
-<text x="30" y="289" font-family="monospace" font-size="14" font-weight="bold" fill="#c7ffd9">CVE-2026-145717  |  F5 BIG-IP APM</text>
-<text x="52" y="309" font-family="monospace" font-size="11" font-weight="normal" fill="#83bd98">Added: 2026-12-09  |  Ransomware use: Unknown</text>
-<text x="30" y="337" font-family="monospace" font-size="14" font-weight="bold" fill="#c7ffd9">CVE-2026-144435  |  F5 AI Guardrails and Red Team</text>
+<text x="30" y="145" font-family="monospace" font-size="14" font-weight="bold" fill="#c7ffd9">CVE-2026-136858  |  JetBrains TeamCity</text>
+<text x="52" y="165" font-family="monospace" font-size="11" font-weight="normal" fill="#83bd98">Added: 2026-12-10  |  Ransomware use: Unknown</text>
+<text x="30" y="193" font-family="monospace" font-size="14" font-weight="bold" fill="#c7ffd9">CVE-2026-147577  |  Fortinet FortiAnalyzer and FortiManager</text>
+<text x="52" y="213" font-family="monospace" font-size="11" font-weight="normal" fill="#83bd98">Added: 2026-12-10  |  Ransomware use: Unknown</text>
+<text x="30" y="241" font-family="monospace" font-size="14" font-weight="bold" fill="#c7ffd9">CVE-2026-0342  |  Palo Alto Networks PAN-OS</text>
+<text x="52" y="261" font-family="monospace" font-size="11" font-weight="normal" fill="#83bd98">Added: 2026-12-10  |  Ransomware use: Unknown</text>
+<text x="30" y="289" font-family="monospace" font-size="14" font-weight="bold" fill="#c7ffd9">CVE-2026-105519  |  Microsoft Windows</text>
+<text x="52" y="309" font-family="monospace" font-size="11" font-weight="normal" fill="#83bd98">Added: 2026-12-10  |  Ransomware use: Unknown</text>
+<text x="30" y="337" font-family="monospace" font-size="14" font-weight="bold" fill="#c7ffd9">CVE-2026-23871  |  Meta Platforms WhatsApp</text>
 <text x="52" y="357" font-family="monospace" font-size="11" font-weight="normal" fill="#83bd98">Added: 2026-12-09  |  Ransomware use: Unknown</text>
-<text x="30" y="385" font-family="monospace" font-size="14" font-weight="bold" fill="#c7ffd9">CVE-2026-131530  |  Cisco Secure Email Gateway</text>
+<text x="30" y="385" font-family="monospace" font-size="14" font-weight="bold" fill="#c7ffd9">CVE-2026-52910  |  Linux Kernel</text>
 <text x="52" y="405" font-family="monospace" font-size="11" font-weight="normal" fill="#83bd98">Added: 2026-12-09  |  Ransomware use: Unknown</text>
-<text x="30" y="433" font-family="monospace" font-size="14" font-weight="bold" fill="#c7ffd9">CVE-2026-145693  |  Microsoft Exchange Server</text>
-<text x="52" y="453" font-family="monospace" font-size="11" font-weight="normal" fill="#83bd98">Added: 2026-12-07  |  Ransomware use: Unknown</text>
+<text x="30" y="433" font-family="monospace" font-size="14" font-weight="bold" fill="#c7ffd9">CVE-2026-142748  |  Microsoft .NET Framework</text>
+<text x="52" y="453" font-family="monospace" font-size="11" font-weight="normal" fill="#83bd98">Added: 2026-12-09  |  Ransomware use: Known</text>
 <line x1="28" y1="330" x2="972" y2="330" stroke="#176b43"/>
 <text x="28" y="350" font-family="monospace" font-size="11" font-weight="normal" fill="#70b58b">Source: CISA KEV catalog | Exploited-vulnerability tracking, NOT a live attack feed</text>
 </svg>
